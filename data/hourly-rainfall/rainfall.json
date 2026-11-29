@@ -112,7 +112,7 @@
           },
           {
             "stationId": "S203",
-            "value": 0.4
+            "value": 0.0
           },
           {
             "stationId": "S127",
@@ -168,7 +168,7 @@
           },
           {
             "stationId": "S116",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S113",
@@ -180,7 +180,7 @@
           },
           {
             "stationId": "S60",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S64",
@@ -359,7 +359,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-11-29T11:10:00+08:00"
+        "timestamp": "2026-11-29T20:25:00+08:00"
       }
     ],
     "stations": [
