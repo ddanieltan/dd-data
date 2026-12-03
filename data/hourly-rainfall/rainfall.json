@@ -175,6 +175,10 @@
             "value": 0.0
           },
           {
+            "stationId": "S234",
+            "value": 0.0
+          },
+          {
             "stationId": "S114",
             "value": 0.0
           },
@@ -351,15 +355,23 @@
             "value": 0.0
           },
           {
+            "stationId": "S232",
+            "value": 0.0
+          },
+          {
             "stationId": "S112",
             "value": 0.0
           },
           {
             "stationId": "S230",
             "value": 0.0
+          },
+          {
+            "stationId": "S231",
+            "value": 0.0
           }
         ],
-        "timestamp": "2026-12-03T05:55:00+08:00"
+        "timestamp": "2026-12-04T05:40:00+08:00"
       }
     ],
     "stations": [
@@ -740,6 +752,15 @@
           "longitude": 103.9112
         },
         "name": "Marine Parade Road"
+      },
+      {
+        "deviceId": "S234",
+        "id": "S234",
+        "location": {
+          "latitude": 1.29426,
+          "longitude": 103.84856
+        },
+        "name": "S234"
       },
       {
         "deviceId": "S114",
@@ -1138,6 +1159,15 @@
         "name": "Scotts Road"
       },
       {
+        "deviceId": "S232",
+        "id": "S232",
+        "location": {
+          "latitude": 1.33496,
+          "longitude": 103.87407
+        },
+        "name": "S232"
+      },
+      {
         "deviceId": "S112",
         "id": "S112",
         "location": {
@@ -1154,6 +1184,15 @@
           "longitude": 103.76444
         },
         "name": "West Coast Road"
+      },
+      {
+        "deviceId": "S231",
+        "id": "S231",
+        "location": {
+          "latitude": 1.45384,
+          "longitude": 103.81706
+        },
+        "name": "S231"
       }
     ]
   },
