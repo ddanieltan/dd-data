@@ -104,7 +104,7 @@
           },
           {
             "stationId": "S208",
-            "value": 0.4
+            "value": 0.0
           },
           {
             "stationId": "S129",
@@ -140,7 +140,7 @@
           },
           {
             "stationId": "S94",
-            "value": 1.2
+            "value": 0.0
           },
           {
             "stationId": "S211",
@@ -180,7 +180,7 @@
           },
           {
             "stationId": "S114",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S60",
@@ -192,11 +192,11 @@
           },
           {
             "stationId": "S66",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S24",
-            "value": 2.6
+            "value": 0.0
           },
           {
             "stationId": "S23",
@@ -240,7 +240,11 @@
           },
           {
             "stationId": "S307",
-            "value": 0.4
+            "value": 0.0
+          },
+          {
+            "stationId": "S106",
+            "value": 0.0
           },
           {
             "stationId": "S227",
@@ -252,15 +256,15 @@
           },
           {
             "stationId": "S305",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S104",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S148",
-            "value": 2.4
+            "value": 0.0
           },
           {
             "stationId": "S302",
@@ -284,11 +288,11 @@
           },
           {
             "stationId": "S224",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S301",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S908",
@@ -356,7 +360,7 @@
           },
           {
             "stationId": "S112",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S230",
@@ -367,7 +371,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-06T17:20:00+08:00"
+        "timestamp": "2026-12-07T02:05:00+08:00"
       }
     ],
     "stations": [
@@ -901,6 +905,15 @@
           "longitude": 104.04156
         },
         "name": "Pulau Tekong Reservoir"
+      },
+      {
+        "deviceId": "S106",
+        "id": "S106",
+        "location": {
+          "latitude": 1.4168,
+          "longitude": 103.9673
+        },
+        "name": "Jalan Noordin (Pulau Ubin)"
       },
       {
         "deviceId": "S227",
