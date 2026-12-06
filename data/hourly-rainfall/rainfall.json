@@ -119,10 +119,6 @@
             "value": 0.0
           },
           {
-            "stationId": "S201",
-            "value": 0.0
-          },
-          {
             "stationId": "S90",
             "value": 0.0
           },
@@ -371,7 +367,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-06T03:20:00+08:00"
+        "timestamp": "2026-12-06T09:05:00+08:00"
       }
     ],
     "stations": [
@@ -626,15 +622,6 @@
           "longitude": 103.87817
         },
         "name": "Kallang Practice Track"
-      },
-      {
-        "deviceId": "S201",
-        "id": "S201",
-        "location": {
-          "latitude": 1.32319,
-          "longitude": 103.76714
-        },
-        "name": "Sunset Way"
       },
       {
         "deviceId": "S90",
