@@ -104,7 +104,7 @@
           },
           {
             "stationId": "S208",
-            "value": 0.0
+            "value": 0.4
           },
           {
             "stationId": "S129",
@@ -116,6 +116,10 @@
           },
           {
             "stationId": "S127",
+            "value": 0.0
+          },
+          {
+            "stationId": "S201",
             "value": 0.0
           },
           {
@@ -136,7 +140,7 @@
           },
           {
             "stationId": "S94",
-            "value": 0.0
+            "value": 1.2
           },
           {
             "stationId": "S211",
@@ -176,7 +180,7 @@
           },
           {
             "stationId": "S114",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S60",
@@ -188,11 +192,11 @@
           },
           {
             "stationId": "S66",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S24",
-            "value": 0.0
+            "value": 2.6
           },
           {
             "stationId": "S23",
@@ -236,11 +240,7 @@
           },
           {
             "stationId": "S307",
-            "value": 0.0
-          },
-          {
-            "stationId": "S106",
-            "value": 0.0
+            "value": 0.4
           },
           {
             "stationId": "S227",
@@ -252,15 +252,15 @@
           },
           {
             "stationId": "S305",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S104",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S148",
-            "value": 0.0
+            "value": 2.4
           },
           {
             "stationId": "S302",
@@ -284,11 +284,11 @@
           },
           {
             "stationId": "S224",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S301",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S908",
@@ -356,7 +356,7 @@
           },
           {
             "stationId": "S112",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S230",
@@ -367,7 +367,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-06T09:05:00+08:00"
+        "timestamp": "2026-12-06T17:20:00+08:00"
       }
     ],
     "stations": [
@@ -622,6 +622,15 @@
           "longitude": 103.87817
         },
         "name": "Kallang Practice Track"
+      },
+      {
+        "deviceId": "S201",
+        "id": "S201",
+        "location": {
+          "latitude": 1.32319,
+          "longitude": 103.76714
+        },
+        "name": "Sunset Way"
       },
       {
         "deviceId": "S90",
@@ -892,15 +901,6 @@
           "longitude": 104.04156
         },
         "name": "Pulau Tekong Reservoir"
-      },
-      {
-        "deviceId": "S106",
-        "id": "S106",
-        "location": {
-          "latitude": 1.4168,
-          "longitude": 103.9673
-        },
-        "name": "Jalan Noordin (Pulau Ubin)"
       },
       {
         "deviceId": "S227",
