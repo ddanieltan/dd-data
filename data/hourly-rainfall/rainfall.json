@@ -36,7 +36,7 @@
           },
           {
             "stationId": "S80",
-            "value": 0.0
+            "value": 0.4
           },
           {
             "stationId": "S81",
@@ -44,7 +44,7 @@
           },
           {
             "stationId": "S40",
-            "value": 0.0
+            "value": 2.0
           },
           {
             "stationId": "S84",
@@ -204,7 +204,7 @@
           },
           {
             "stationId": "S69",
-            "value": 0.0
+            "value": 5.8
           },
           {
             "stationId": "S123",
@@ -248,7 +248,7 @@
           },
           {
             "stationId": "S227",
-            "value": 0.0
+            "value": 2.4
           },
           {
             "stationId": "S228",
@@ -260,7 +260,7 @@
           },
           {
             "stationId": "S104",
-            "value": 0.0
+            "value": 2.0
           },
           {
             "stationId": "S148",
@@ -320,11 +320,11 @@
           },
           {
             "stationId": "S308",
-            "value": 0.0
+            "value": 2.2
           },
           {
             "stationId": "S902",
-            "value": 0.0
+            "value": 0.6
           },
           {
             "stationId": "S903",
@@ -368,10 +368,10 @@
           },
           {
             "stationId": "S231",
-            "value": 0.0
+            "value": 0.2
           }
         ],
-        "timestamp": "2026-12-07T08:30:00+08:00"
+        "timestamp": "2026-12-07T16:50:00+08:00"
       }
     ],
     "stations": [
