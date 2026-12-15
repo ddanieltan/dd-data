@@ -287,10 +287,6 @@
             "value": 0.0
           },
           {
-            "stationId": "S224",
-            "value": 0.0
-          },
-          {
             "stationId": "S301",
             "value": 0.0
           },
@@ -308,7 +304,7 @@
           },
           {
             "stationId": "S71",
-            "value": 0.8
+            "value": 0.0
           },
           {
             "stationId": "S904",
@@ -371,7 +367,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-14T17:00:00+08:00"
+        "timestamp": "2026-12-15T14:55:00+08:00"
       }
     ],
     "stations": [
@@ -1004,15 +1000,6 @@
           "longitude": 103.91971
         },
         "name": "Bedok Reservoir"
-      },
-      {
-        "deviceId": "S224",
-        "id": "S224",
-        "location": {
-          "latitude": 1.34394,
-          "longitude": 103.98386
-        },
-        "name": "Airport Boulevard"
       },
       {
         "deviceId": "S301",
