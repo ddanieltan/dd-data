@@ -143,6 +143,10 @@
             "value": 0.0
           },
           {
+            "stationId": "S11",
+            "value": 0.0
+          },
+          {
             "stationId": "S211",
             "value": 0.0
           },
@@ -371,7 +375,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-18T15:05:00+08:00"
+        "timestamp": "2026-12-18T22:15:00+08:00"
       }
     ],
     "stations": [
@@ -680,6 +684,15 @@
           "longitude": 103.9489
         },
         "name": "Pasir Ris Street 51"
+      },
+      {
+        "deviceId": "S11",
+        "id": "S11",
+        "location": {
+          "latitude": 1.36795,
+          "longitude": 103.69576
+        },
+        "name": "Choa Chu Kang Road"
       },
       {
         "deviceId": "S211",
