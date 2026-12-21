@@ -24,7 +24,7 @@
           },
           {
             "stationId": "S214",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S215",
@@ -152,7 +152,7 @@
           },
           {
             "stationId": "S132",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S119",
@@ -172,10 +172,6 @@
           },
           {
             "stationId": "S116",
-            "value": 0.0
-          },
-          {
-            "stationId": "S113",
             "value": 0.0
           },
           {
@@ -375,7 +371,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-21T17:35:00+08:00"
+        "timestamp": "2026-12-22T03:50:00+08:00"
       }
     ],
     "stations": [
@@ -756,15 +752,6 @@
           "longitude": 103.7545
         },
         "name": "Pasir Panjang Terminal"
-      },
-      {
-        "deviceId": "S113",
-        "id": "S113",
-        "location": {
-          "latitude": 1.305,
-          "longitude": 103.9112
-        },
-        "name": "Marine Parade Road"
       },
       {
         "deviceId": "S234",
