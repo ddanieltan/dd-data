@@ -110509,12 +110509,24 @@
           "value": 26.4
         },
         {
+          "station_id": "S50",
+          "value": 25.7
+        },
+        {
           "station_id": "S106",
           "value": 26.1
         },
         {
+          "station_id": "S43",
+          "value": 26.6
+        },
+        {
           "station_id": "S44",
           "value": 24.7
+        },
+        {
+          "station_id": "S121",
+          "value": 25.5
         },
         {
           "station_id": "S116",
@@ -110531,6 +110543,10 @@
         {
           "station_id": "S111",
           "value": 25.2
+        },
+        {
+          "station_id": "S102",
+          "value": 27.3
         },
         {
           "station_id": "S80",
