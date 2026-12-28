@@ -40,7 +40,7 @@
           },
           {
             "stationId": "S81",
-            "value": 0.2
+            "value": 0.0
           },
           {
             "stationId": "S40",
@@ -371,7 +371,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-28T20:20:00+08:00"
+        "timestamp": "2026-12-29T06:50:00+08:00"
       }
     ],
     "stations": [
