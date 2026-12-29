@@ -112,7 +112,7 @@
           },
           {
             "stationId": "S203",
-            "value": 0.0
+            "value": 0.2
           },
           {
             "stationId": "S127",
@@ -156,7 +156,7 @@
           },
           {
             "stationId": "S119",
-            "value": 0.0
+            "value": 0.4
           },
           {
             "stationId": "S117",
@@ -335,6 +335,10 @@
             "value": 0.0
           },
           {
+            "stationId": "S33",
+            "value": 0.0
+          },
+          {
             "stationId": "S77",
             "value": 0.0
           },
@@ -371,7 +375,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-29T06:50:00+08:00"
+        "timestamp": "2026-12-29T12:50:00+08:00"
       }
     ],
     "stations": [
@@ -1112,6 +1116,15 @@
           "longitude": 103.76699
         },
         "name": "Lorong Kismis"
+      },
+      {
+        "deviceId": "S33",
+        "id": "S33",
+        "location": {
+          "latitude": 1.3082,
+          "longitude": 103.71
+        },
+        "name": "Jurong Pier Road"
       },
       {
         "deviceId": "S77",
