@@ -159,10 +159,6 @@
             "value": 0.0
           },
           {
-            "stationId": "S117",
-            "value": 0.0
-          },
-          {
             "stationId": "S910",
             "value": 0.0
           },
@@ -375,7 +371,7 @@
             "value": 0.0
           }
         ],
-        "timestamp": "2026-12-30T10:05:00+08:00"
+        "timestamp": "2026-12-30T17:45:00+08:00"
       }
     ],
     "stations": [
@@ -720,15 +716,6 @@
           "longitude": 103.8622
         },
         "name": "Nicoll Highway"
-      },
-      {
-        "deviceId": "S117",
-        "id": "S117",
-        "location": {
-          "latitude": 1.2542,
-          "longitude": 103.6741
-        },
-        "name": "Banyan Road (Jurong Island)"
       },
       {
         "deviceId": "S910",
